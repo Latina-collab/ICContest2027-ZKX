@@ -1,0 +1,11 @@
+# Only reviewed project files are published. Keep local notes and assets private.
+/*
+!/.gitignore
+!/.github/
+/.github/*
+!/.github/README.md
+!/src/
+/src/*
+!/src/probe_vram.py
+!/src/audit_vram.py
+!/src/test_vram.ps1
