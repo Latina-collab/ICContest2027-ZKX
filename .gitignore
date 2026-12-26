@@ -1,6 +1,7 @@
 # Only reviewed project files are published. Keep local notes and assets private.
 /*
 !/.gitignore
+!/AGENTS.md
 !/.github/
 /.github/*
 !/.github/README.md
